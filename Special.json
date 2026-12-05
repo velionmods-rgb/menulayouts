@@ -1,0 +1,37 @@
+{
+  "name": "Special Access",
+  "rank": "special",
+  "base": 14,
+  "background": "#10131B",
+  "panel": "#1B2230",
+  "accent": "#8B7CFF",
+  "border": "#3B4260",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-SPECIAL-95SPZ-UJLOZ"
+    ]
+  },
+  "design": {
+    "template": "glass",
+    "navigation": "sidebar",
+    "cards": "rounded",
+    "density": "comfortable",
+    "sections": [
+      "Overview",
+      "Features",
+      "Settings",
+      "Appearance"
+    ],
+    "components": [
+      "sidebar",
+      "header",
+      "cards",
+      "glass-panels"
+    ],
+    "header": true,
+    "playerbar": false,
+    "sidebarWidth": 25,
+    "cornerRadius": 18
+  }
+}

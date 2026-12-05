@@ -1,0 +1,37 @@
+{
+  "name": "Content Creator Access",
+  "rank": "content creator",
+  "base": 14,
+  "background": "#313338",
+  "panel": "#2B2D31",
+  "accent": "#5865F2",
+  "border": "#42454C",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-CONTENT-CREATOR-AVCO6-RDFVV"
+    ]
+  },
+  "design": {
+    "template": "discord",
+    "navigation": "sidebar",
+    "cards": "rounded",
+    "density": "comfortable",
+    "sections": [
+      "Dashboard",
+      "Creator Tools",
+      "Profiles",
+      "Settings"
+    ],
+    "components": [
+      "server-rail",
+      "sidebar",
+      "header",
+      "cards"
+    ],
+    "header": true,
+    "playerbar": false,
+    "sidebarWidth": 26,
+    "cornerRadius": 14
+  }
+}
