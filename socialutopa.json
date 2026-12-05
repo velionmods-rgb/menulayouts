@@ -2,10 +2,10 @@
   "name": "CONTENT CREATORS — @socialutopia",
   "rank": "content creator",
   "base": 14,
-  "background": "#030509",
-  "panel": "#080A0E",
-  "accent": "#005CFF",
-  "border": "#232B3A",
+  "background": "#04060A",
+  "panel": "#080A0F",
+  "accent": "#0A5CFF",
+  "border": "#181E2C",
   "license": {
     "required": true,
     "keys": [
@@ -20,7 +20,7 @@
     "sidebarWidth": 0,
     "cards": "two-column-dark-panels",
     "density": "compact",
-    "cornerRadius": 18,
+    "cornerRadius": 20,
     "header": true,
     "playerbar": true,
     "sections": [
@@ -40,12 +40,12 @@
       "Protection"
     ],
     "components": [
-      "shax-wordmark",
-      "top-navigation",
-      "social-actions",
-      "two-column-panels",
-      "bottom-dock",
-      "hotkey-hint"
+      "shax-stacked-wordmark",
+      "top-navigation-pills",
+      "social-utility-actions",
+      "two-column-accent-panels",
+      "expandable-bottom-dock",
+      "hotkey-search-hint"
     ],
     "layout": "reference-structure"
   },
