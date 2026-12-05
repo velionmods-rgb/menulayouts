@@ -1,9 +1,0 @@
-{
-  "name": "Obsidian Command",
-  "rank": "admin",
-  "base": 13,
-  "background": "#0B0D12",
-  "panel": "#171C27",
-  "accent": "#D9A441",
-  "border": "#8F6B2D"
-}
