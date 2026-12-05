@@ -1,0 +1,9 @@
+{
+  "name": "Velvet Special",
+  "rank": "special",
+  "base": 12,
+  "background": "#101827",
+  "panel": "#1B2A40",
+  "accent": "#36D6C5",
+  "border": "#36D6C5"
+}

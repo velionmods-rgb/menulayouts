@@ -1,0 +1,9 @@
+{
+  "name": "Obsidian Admin",
+  "rank": "admin",
+  "base": 13,
+  "background": "#14111D",
+  "panel": "#241D32",
+  "accent": "#F4C95D",
+  "border": "#F4C95D"
+}
