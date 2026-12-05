@@ -1,0 +1,42 @@
+{
+  "name": "ADMIN CONTROL CENTER",
+  "rank": "admin",
+  "base": 14,
+  "background": "#090D12",
+  "panel": "#141C24",
+  "accent": "#FF5364",
+  "border": "#54313A",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-ADMIN-HAP9M-XR2J3"
+    ]
+  },
+  "design": {
+    "renderer": "admin_console",
+    "template": "admin_console",
+    "navigation": "control-sidebar",
+    "sidebarWidth": 25,
+    "cards": "operations-panels",
+    "density": "compact",
+    "cornerRadius": 10,
+    "header": true,
+    "playerbar": false,
+    "sections": [
+      "Dashboard",
+      "Users",
+      "Licenses",
+      "Visuals",
+      "System",
+      "Logs",
+      "Settings"
+    ],
+    "components": [
+      "admin-sidebar",
+      "operations-header",
+      "system-status",
+      "control-modules",
+      "audit-panel"
+    ]
+  }
+}

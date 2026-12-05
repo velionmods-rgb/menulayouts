@@ -1,0 +1,42 @@
+{
+  "name": "SPECIAL ACCESS",
+  "rank": "special",
+  "base": 14,
+  "background": "#090710",
+  "panel": "#171025",
+  "accent": "#B46CFF",
+  "border": "#52317A",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-SPECIAL-95SPZ-UJLOZ"
+    ]
+  },
+  "design": {
+    "renderer": "special_console",
+    "template": "special_console",
+    "navigation": "numbered-rail",
+    "sidebarWidth": 10,
+    "cards": "high-contrast",
+    "density": "compact",
+    "cornerRadius": 12,
+    "header": true,
+    "playerbar": false,
+    "sections": [
+      "Command",
+      "Visuals",
+      "Vehicles",
+      "Players",
+      "World",
+      "Utilities",
+      "Settings"
+    ],
+    "components": [
+      "status-strip",
+      "numbered-navigation",
+      "secure-session",
+      "console-panel",
+      "section-heading"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "TEAM WORKSPACE",
+  "rank": "team",
+  "base": 14,
+  "background": "#0B1422",
+  "panel": "#13243A",
+  "accent": "#43A6FF",
+  "border": "#264B73",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-TEAM-P36UZ-YRCER"
+    ]
+  },
+  "design": {
+    "renderer": "team_workspace",
+    "template": "team_workspace",
+    "navigation": "workspace-sidebar",
+    "sidebarWidth": 22,
+    "cards": "workspace-panels",
+    "density": "comfortable",
+    "cornerRadius": 14,
+    "header": true,
+    "playerbar": false,
+    "sections": [
+      "Overview",
+      "Targeting",
+      "Visuals",
+      "Vehicles",
+      "World",
+      "Players",
+      "Preferences"
+    ],
+    "components": [
+      "workspace-switcher",
+      "team-sidebar",
+      "member-status",
+      "content-panel",
+      "section-counter"
+    ]
+  }
+}

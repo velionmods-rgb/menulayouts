@@ -1,0 +1,42 @@
+{
+  "name": "CREATOR STUDIO",
+  "rank": "content creator",
+  "base": 14,
+  "background": "#111019",
+  "panel": "#201B2D",
+  "accent": "#C77DFF",
+  "border": "#59406F",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-CONTENT-CREATOR-AVCO6-RDFVV"
+    ]
+  },
+  "design": {
+    "renderer": "creator_studio",
+    "template": "creator_studio",
+    "navigation": "icon-rail",
+    "sidebarWidth": 8,
+    "cards": "editorial-canvas",
+    "density": "comfortable",
+    "cornerRadius": 18,
+    "header": true,
+    "playerbar": false,
+    "sections": [
+      "Studio",
+      "Visuals",
+      "Vehicles",
+      "Players",
+      "World",
+      "Utilities",
+      "Settings"
+    ],
+    "components": [
+      "creator-header",
+      "tool-rail",
+      "editorial-canvas",
+      "workspace-label",
+      "creator-status"
+    ]
+  }
+}
