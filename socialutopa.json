@@ -1,0 +1,53 @@
+{
+  "name": "CONTENT CREATORS — @socialutopia",
+  "rank": "content creator",
+  "base": 14,
+  "background": "#030509",
+  "panel": "#080A0E",
+  "accent": "#005CFF",
+  "border": "#232B3A",
+  "license": {
+    "required": true,
+    "keys": [
+      "SHAX-CONTENT-CREATOR-AVCO6-RDFVV"
+    ]
+  },
+  "design": {
+    "renderer": "socialutopia_creator",
+    "template": "shax_socialutopia_v1",
+    "reference": "socialutopia",
+    "navigation": "top-tabs",
+    "sidebarWidth": 0,
+    "cards": "two-column-dark-panels",
+    "density": "compact",
+    "cornerRadius": 18,
+    "header": true,
+    "playerbar": true,
+    "sections": [
+      "Combat",
+      "Visuals",
+      "Misc",
+      "Social"
+    ],
+    "bottomNavigation": [
+      "Aimbot",
+      "Movement",
+      "World",
+      "Players",
+      "Config",
+      "Loadout",
+      "Settings",
+      "Protection"
+    ],
+    "components": [
+      "shax-wordmark",
+      "top-navigation",
+      "social-actions",
+      "two-column-panels",
+      "bottom-dock",
+      "hotkey-hint"
+    ],
+    "layout": "reference-structure"
+  },
+  "creator": "@socialutopia"
+}
